@@ -1,0 +1,17 @@
+menu "Temperature Logger"
+
+    config TEMPERATURE_THRESHOLD
+        int "Temperature threshold"
+        default 25
+        help
+            Set the temperature threshold in Celsius for triggering an alert.
+    
+    config TICK_INTERVAL_MS
+        int "Tick interval (ms)"
+        default 1000
+        help
+            Set the tick interval in milliseconds for periodic temperature checks.
+
+endmenu
+
+source "Kconfig.zephyr"
